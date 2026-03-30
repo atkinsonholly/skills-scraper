@@ -54,6 +54,9 @@ npx skills-installer scan ./my-skill/SKILL.md
 Any of these work in your `skills.txt`:
 
 ```
+# A GitHub repo root URL — scans recursively from repo root
+https://github.com/owner/repo
+
 # A GitHub directory — installs every skill found inside it, recursively
 https://github.com/owner/repo/tree/main/skills/
 
@@ -72,7 +75,7 @@ If a URL points at a directory containing multiple skills, all of them are insta
 
 Every file is scanned before it's written to disk. SKILL.md files are injected into Claude's system prompt, which makes them a potential attack surface for prompt injection.
 
-Files are **blocked** if they contain hidden characters, prompt injection phrases, fake conversation markers, or encoded payloads. You'll see a clear error if something is blocked. Use `--force` to override, but only after reviewing the file yourself.
+High-confidence prompt-injection and exfiltration patterns are **blocked** by default. Lower-confidence signals (for example role markers, shell/code snippets, or long encoded-looking strings) are reported as **warnings** so legitimate security and tooling skills can still install. You'll see a clear report during install. Use `--force` to override blockers, but only after reviewing the file yourself.
 
 ---
 
