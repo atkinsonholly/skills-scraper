@@ -1,0 +1,12 @@
+{
+  "name": "skills-installer",
+  "version": "1.0.0",
+  "description": "Fetch, scan, and install Claude SKILL.md files from a URL list",
+  "type": "module",
+  "bin": {
+    "skills-installer": "./skills.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

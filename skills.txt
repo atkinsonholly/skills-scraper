@@ -1,0 +1,12 @@
+# Paste your skill URLs here, one per line.
+# Lines starting with # are ignored. Blank lines are ignored.
+
+# Smart contract
+https://github.com/quillai-network/qs_skills
+https://github.com/Archethect/sc-auditor
+https://github.com/marchev/claudit
+https://github.com/pashov/skills
+https://github.com/trailofbits/skills
+https://github.com/Cyfrin/solskill
+https://github.com/kadenzipfel/scv-scan/tree/main
+https://github.com/OpenZeppelin/openzeppelin-skills/tree/main/skills  
